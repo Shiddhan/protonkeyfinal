@@ -1,0 +1,33 @@
+body {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;height: 100vh;
+    margin: 0; background-color: midnightblue;
+
+}
+
+.container{
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 16px 40px;
+    transition: 0.3s ease;
+    background: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+    border: none;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 212, 255, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.container:hover{
+    background: linear-gradient(135deg, #00ffff 0%, #0088ff 100%);
+    box-shadow: 0 12px 30px rgba(0, 212, 255, 0.6);
+    transform: translateY(-2px);
+}
+
+.container:active {
+    transform: translateY(0);
+}
